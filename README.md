@@ -4,10 +4,8 @@
 
 This project provides a **data-driven risk framework** using 60+ years of NTSB accident data to establish the optimal safety foundation for a new aviation division. The analysis segments risk into three measurable scores to deliver **concrete, actionable policies** for fleet procurement and operational deployment, minimizing liability and catastrophic loss.
 
-* **Final Notebook:** [Link to your final Aviation.ipynb file here]
-* **Stakeholder Presentation:** [Link to your Final Presentation PDF here]
 
----
+
 
 ## Business Understanding
 
